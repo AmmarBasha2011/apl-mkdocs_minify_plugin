@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_minify_plugin",
+  "package": "mkdocs-minify-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_minify_plugin — مكتبة mkdocs_minify_plugin للغة APL للغة APL",
+  "description": "مكتبة mkdocs_minify_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_minify_plugin.",
+  "entry": "mkdocs_minify_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-minify-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_minify_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_minify_plugin"
+}
