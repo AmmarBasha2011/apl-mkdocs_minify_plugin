@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mkdocs_minify_plugin للغة APL
 
 مكتبة mkdocs_minify_plugin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_minify_plugin`.
